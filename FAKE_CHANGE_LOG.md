@@ -1,2 +1,3 @@
 2022-08-04 20:44:43 +0000 - Added support for file uploads
 2022-08-04 17:29:17 +0000 - Fixed typos in comments
+2022-08-04 12:20:50 +0000 - Fixed issue with infinite scroll
