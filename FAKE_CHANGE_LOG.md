@@ -5,3 +5,4 @@
 2022-08-10 17:57:15 +0000 - Refactored database queries
 2022-08-13 08:15:29 +0000 - Implemented search functionality
 2022-08-13 18:07:18 +0000 - Fixed memory leak issue
+2022-08-16 15:32:29 +0000 - Refactored code for better code organization
