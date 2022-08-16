@@ -7,3 +7,4 @@
 2022-08-13 18:07:18 +0000 - Fixed memory leak issue
 2022-08-16 15:32:29 +0000 - Refactored code for better code organization
 2022-08-16 11:42:28 +0000 - Implemented feature toggle functionality
+2022-08-16 19:17:14 +0000 - Fixed issue with infinite scroll
