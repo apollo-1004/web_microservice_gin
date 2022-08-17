@@ -8,3 +8,4 @@
 2022-08-16 15:32:29 +0000 - Refactored code for better code organization
 2022-08-16 11:42:28 +0000 - Implemented feature toggle functionality
 2022-08-16 19:17:14 +0000 - Fixed issue with infinite scroll
+2022-08-17 08:25:36 +0000 - Updated documentation with examples
