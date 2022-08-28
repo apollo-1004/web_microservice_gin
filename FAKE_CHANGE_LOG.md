@@ -24,3 +24,4 @@
 2022-08-26 13:35:22 +0000 - Refactored database queries
 2022-08-27 15:39:05 +0000 - Added logging for debugging purposes
 2022-08-27 18:47:40 +0000 - Refactored code for better code organization
+2022-08-28 11:28:52 +0000 - Added support for dark mode
