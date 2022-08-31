@@ -27,3 +27,4 @@
 2022-08-28 11:28:52 +0000 - Added support for dark mode
 2022-08-28 13:43:01 +0000 - Optimized performance of sorting algorithm
 2022-08-28 09:15:41 +0000 - Fixed XSS vulnerability
+2022-08-31 11:53:21 +0000 - Refactored code for better code organization
