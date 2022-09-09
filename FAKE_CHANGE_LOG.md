@@ -33,3 +33,4 @@
 2022-08-31 09:48:50 +0000 - Refactored CSS for improved styling
 2022-09-06 10:24:55 +0000 - Fixed issue with file downloads
 2022-09-09 14:28:29 +0000 - Added support for webhooks
+2022-09-09 11:44:27 +0000 - Fixed typos in comments
