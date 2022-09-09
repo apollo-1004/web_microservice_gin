@@ -35,3 +35,4 @@
 2022-09-09 14:28:29 +0000 - Added support for webhooks
 2022-09-09 11:44:27 +0000 - Fixed typos in comments
 2022-09-09 18:44:47 +0000 - Optimized database schema
+2022-09-09 19:46:59 +0000 - Added support for error reporting
