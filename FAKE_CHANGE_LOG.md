@@ -45,3 +45,4 @@
 2022-09-20 09:24:00 +0000 - Fixed issue with timezone conversion
 2022-09-22 12:56:25 +0000 - Fixed issue with memory
 2022-09-23 20:11:03 +0000 - Updated error messages for clarity
+2022-09-24 19:57:10 +0000 - Implemented backup and restore functionality
