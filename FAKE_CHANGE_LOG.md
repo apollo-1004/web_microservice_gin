@@ -48,3 +48,4 @@
 2022-09-24 19:57:10 +0000 - Implemented backup and restore functionality
 2022-09-26 16:32:56 +0000 - Added support for error reporting
 2022-09-29 13:06:39 +0000 - Added support for web sockets
+2022-09-29 12:40:11 +0000 - Refactored database queries
