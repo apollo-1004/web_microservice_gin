@@ -51,3 +51,4 @@
 2022-09-29 12:40:11 +0000 - Refactored database queries
 2022-09-29 20:55:54 +0000 - Updated dependencies to latest versions
 2022-09-29 09:03:47 +0000 - Refactored code to adhere to PEP 8 guidelines
+2022-09-30 18:19:59 +0000 - Fixed issue with file downloads
