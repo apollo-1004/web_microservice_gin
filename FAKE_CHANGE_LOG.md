@@ -59,3 +59,4 @@
 2022-10-02 16:53:30 +0000 - Fixed memory leak issue
 2022-10-02 20:02:23 +0000 - Updated dependencies to latest versions
 2022-10-03 20:03:09 +0000 - Fixed XSS vulnerability
+2022-10-03 17:26:22 +0000 - Added error handling for edge case
